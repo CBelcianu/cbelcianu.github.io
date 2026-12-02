@@ -171,14 +171,14 @@ h3 { font: 700 17px/1.35 var(--mono); color: var(--text); margin: 0; }
 @media (min-width: 760px) { .ride { grid-template-columns: auto 1fr; } }
 .kv { margin: 0; font: 14px/1.8 var(--mono); }
 .kv div { display: grid; grid-template-columns: 92px 1fr; gap: 12px; }
-.kv dt { color: var(--mint); font-weight: 700; }
+.kv dt { color: var(--crimson-ink); font-weight: 700; }
 .kv dt::after { content: ":"; color: var(--muted); }
 .kv dd { margin: 0; color: var(--text-2); }
 .kv .total { color: var(--text); }
 .season-bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; font: 13.5px var(--mono); align-self: center; }
 .season-bars li { display: grid; grid-template-columns: 72px 1fr 72px; gap: 12px; align-items: center; }
 .season-bars .sl { color: var(--muted); }
-.season-bars .bar { height: 12px; background: var(--bg-deep); position: relative; color: var(--mint); }
+.season-bars .bar { height: 12px; background: var(--bg-deep); position: relative; color: var(--crimson-ink); }
 .season-bars .bar::after { content: ""; position: absolute; inset: 0; width: var(--w); background: repeating-linear-gradient(90deg, currentColor 0 8px, transparent 8px 10px); }
 .season-bars .km { text-align: right; color: var(--text); }
 .s1 { color: var(--mint); }
@@ -188,7 +188,7 @@ h3 { font: 700 17px/1.35 var(--mono); color: var(--text); margin: 0; }
 .log-row { all: unset; box-sizing: border-box; width: 100%; display: grid; grid-template-columns: 40px 1fr auto 56px; gap: 12px; padding: 7px 6px; cursor: pointer; font: 14px var(--mono); }
 .log-row:hover, .log-row:focus-visible { background: var(--bg-raise); }
 .log-row:focus-visible { outline: 2px solid var(--mint); outline-offset: -2px; }
-.ride-log .season { color: var(--mint); }
+.ride-log .season { color: var(--crimson-ink); }
 .ride-log .go { color: var(--crimson-ink); text-align: right; opacity: 0; transition: opacity .15s; }
 .log-row:hover .go, .log-row:focus-visible .go { opacity: 1; }
 @media (hover: none) { .ride-log .go { opacity: 1; } }
