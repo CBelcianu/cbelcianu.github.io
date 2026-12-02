@@ -156,7 +156,7 @@ h3 { font: 700 17px/1.35 var(--mono); color: var(--text); margin: 0; }
 /* skills */
 .skills { margin: 0; display: grid; gap: 18px; }
 .skill-row { display: grid; gap: 8px; }
-@media (min-width: 720px) { .skill-row { grid-template-columns: 130px 1fr; } }
+@media (min-width: 720px) { .skill-row { grid-template-columns: 160px 1fr; } }
 .skills dt { font: 600 14px var(--mono); color: var(--crimson-ink); padding-top: 4px; }
 .skills dt::after { content: ":"; color: var(--muted); }
 .skills dd { margin: 0; }
