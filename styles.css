@@ -90,7 +90,7 @@ h1 { font: 800 clamp(38px, 7vw, 64px)/1.04 var(--mono); letter-spacing: -.04em; 
 /* neofetch */
 .fetch-wrap .cmd { margin-bottom: 16px; }
 .fetch { display: flex; gap: 40px; align-items: flex-start; font: 14px/1.7 var(--mono); border-left: 1px solid var(--line); padding-left: 22px; margin-left: 6px; }
-.fetch-logo { margin: 4px 0 0; font: 700 14px/1.1 var(--mono); color: var(--mint); text-shadow: 0 0 10px rgba(164, 212, 180, .35); flex: none; }
+.fetch-logo { margin: 4px 0 0; font: 700 14px/1.1 var(--mono); color: var(--crimson-ink); text-shadow: 0 0 10px rgba(255, 92, 138, .35); flex: none; }
 @media (max-width: 640px) { .fetch-logo { display: none; } }
 .fetch-info { min-width: 0; }
 .fetch-title { margin: 0; color: var(--muted); font-weight: 700; }
@@ -98,7 +98,7 @@ h1 { font: 800 clamp(38px, 7vw, 64px)/1.04 var(--mono); letter-spacing: -.04em; 
 .fetch-rule { margin: 0 0 6px; color: var(--muted); }
 .fetch dl { margin: 0; }
 .fetch dl div { display: grid; grid-template-columns: 92px 1fr; gap: 12px; }
-.fetch dt { color: var(--mint); font-weight: 700; }
+.fetch dt { color: var(--crimson-ink); font-weight: 700; }
 .fetch dt::after { content: ":"; color: var(--muted); }
 .fetch dd { margin: 0; color: var(--text-2); }
 .swatches { display: flex; margin-top: 14px; }
