@@ -304,3 +304,13 @@ h1.sec-head { font: 500 clamp(20px, 3.4vw, 28px) var(--mono); letter-spacing: 0;
   .caret, .prompt .cur { animation: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* typing */
+.type-kv div { grid-template-columns: 84px 1fr; }
+.kv a.ext { color: var(--mint); text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+.kv a.ext::after { content: " ↗"; color: var(--crimson-ink); }
+.kv a.ext:hover { color: var(--text); border-color: var(--crimson-ink); }
+.type-win { width: calc(100% - 8px); max-width: 340px; justify-self: center; box-shadow: 8px 8px 0 var(--crimson); }
+.type-win .prompt { margin-bottom: 14px !important; }
+.type-wpm { margin: 0; font: 13px var(--mono); color: var(--muted); }
+.type-wpm b { font-size: 30px; color: var(--mint); letter-spacing: -.03em; margin-right: 4px; }
