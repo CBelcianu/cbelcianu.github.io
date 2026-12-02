@@ -87,13 +87,28 @@ h1 { font: 800 clamp(38px, 7vw, 64px)/1.04 var(--mono); letter-spacing: -.04em; 
 .exif b { color: var(--mint); font-weight: 500; }
 .exif b::before { content: "● "; }
 
-/* stats */
-.stats-wrap .cmd { margin-bottom: 14px; }
-.stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
-@media (min-width: 860px) { .stats { grid-template-columns: repeat(4, 1fr); } }
-.stat { background: var(--bg); padding: 16px 18px; }
-.stat .num { display: block; font: 700 28px var(--mono); color: var(--mint); letter-spacing: -.03em; }
-.stat .lbl { display: block; font-size: 13.5px; line-height: 1.4; color: var(--muted); margin-top: 4px; }
+/* neofetch */
+.fetch-wrap .cmd { margin-bottom: 16px; }
+.fetch { display: flex; gap: 40px; align-items: flex-start; font: 14px/1.7 var(--mono); border-left: 1px solid var(--line); padding-left: 22px; margin-left: 6px; }
+.fetch-logo { margin: 4px 0 0; font: 700 14px/1.1 var(--mono); color: var(--mint); text-shadow: 0 0 10px rgba(164, 212, 180, .35); flex: none; }
+@media (max-width: 640px) { .fetch-logo { display: none; } }
+.fetch-info { min-width: 0; }
+.fetch-title { margin: 0; color: var(--muted); font-weight: 700; }
+.fetch-title span { color: var(--mint); }
+.fetch-rule { margin: 0 0 6px; color: var(--muted); }
+.fetch dl { margin: 0; }
+.fetch dl div { display: grid; grid-template-columns: 92px 1fr; gap: 12px; }
+.fetch dt { color: var(--mint); font-weight: 700; }
+.fetch dt::after { content: ":"; color: var(--muted); }
+.fetch dd { margin: 0; color: var(--text-2); }
+.swatches { display: flex; margin-top: 14px; }
+.swatches i { width: 26px; height: 16px; }
+.swatches i:nth-child(1) { background: var(--bg-deep); }
+.swatches i:nth-child(2) { background: var(--bg-raise); }
+.swatches i:nth-child(3) { background: var(--crimson); }
+.swatches i:nth-child(4) { background: var(--crimson-ink); }
+.swatches i:nth-child(5) { background: var(--mint); }
+.swatches i:nth-child(6) { background: var(--text); }
 
 /* sections */
 .section { padding-top: 64px; }
