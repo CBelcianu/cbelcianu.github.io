@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Off the clock · Cătălin Belcianu</title>
-  <meta name="description" content="Cătălin Belcianu off the clock: motorcycling seasons, places ridden and a map of the trips.">
+  <meta name="description" content="Cătălin Belcianu off the clock: motorcycling seasons and a map of the rides, and basketball.">
   <meta name="theme-color" content="#3B1C32">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%233B1C32'/%3E%3Ctext x='5' y='22' font-family='monospace' font-size='16' font-weight='700' fill='%23A4D4B4'%3E%3E_%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,7 +32,13 @@
       <div class="otc">
         <p class="otc-intro">What I'm up to when I'm not shipping code.</p>
 
-        <h3 class="sub-cmd"><span class="ps1">~/off-the-clock $</span> ride --stats</h3>
+        <h3 class="sub-cmd"><span class="ps1">~/off-the-clock $</span> ls</h3>
+        <p class="ls-out"><a href="#riding">riding/</a><a href="#basketball">basketball/</a></p>
+
+        <div class="hobby" id="riding">
+        <h2 class="hobby-head"><span class="ps1">~/off-the-clock $</span> cd riding <span class="dim"># motorcycling</span></h2>
+
+        <h3 class="sub-cmd"><span class="ps1">~/off-the-clock/riding $</span> ride --stats</h3>
         <div class="ride">
           <dl class="kv">
             <div><dt>bike</dt><dd>2025 yamaha mt-07</dd></div>
@@ -46,7 +52,7 @@
           </ul>
         </div>
 
-        <h3 class="sub-cmd"><span class="ps1">~/off-the-clock $</span> ride --log</h3>
+        <h3 class="sub-cmd"><span class="ps1">~/off-the-clock/riding $</span> ride --log</h3>
         <ol class="ride-log">
               <li class="hq-row"><button type="button" class="log-row" data-slug="cluj-napoca"><span class="season">hq</span><span class="place">cluj-napoca</span><span class="county">cluj</span><span class="go" aria-hidden="true">→ map</span></button></li>
               <li><button type="button" class="log-row" data-slug="tarnita"><span class="season">season 1</span><span class="place">tarnița</span><span class="county">cluj</span><span class="go" aria-hidden="true">→ map</span></button></li>
@@ -57,7 +63,7 @@
               <li><button type="button" class="log-row" data-slug="sipote-waterfall"><span class="season">season 2</span><span class="place">șipote waterfall</span><span class="county">alba</span><span class="go" aria-hidden="true">→ map</span></button></li>
         </ol>
 
-        <h3 class="sub-cmd"><span class="ps1">~/off-the-clock $</span> ride --map</h3>
+        <h3 class="sub-cmd"><span class="ps1">~/off-the-clock/riding $</span> ride --map</h3>
         <figure class="rmap-win">
           <div class="win-bar"><i></i><i></i><i></i><span>~/rides/transylvania.map</span></div>
           <div class="rm-stage">
@@ -96,6 +102,37 @@
           </div>
         </figure>
         <p class="map-legend"><span class="m-hq">◆ hq</span><span class="m-place">● place</span><span class="m-ref">+ city</span><span class="m-visited">▦ county ridden</span></p>
+        </div>
+
+        <div class="hobby" id="basketball">
+        <h2 class="hobby-head"><span class="ps1">~/off-the-clock $</span> cd basketball <span class="dim"># hoops</span></h2>
+
+        <h3 class="sub-cmd"><span class="ps1">~/off-the-clock/basketball $</span> hoops --about</h3>
+        <div class="hoops">
+          <dl class="kv hoops-kv">
+            <div><dt>plays</dt><dd>basketball, in my free time</dd></div>
+            <div><dt>team</dt><dd>golden state warriors</dd></div>
+            <div><dt>goat</dt><dd>stephen curry <span class="dim">#30</span></dd></div>
+          </dl>
+          <figure class="court-win">
+            <div class="win-bar"><i></i><i></i><i></i><span>~/hoops/court.svg</span></div>
+            <svg class="court" viewBox="-10 -10 520 490" role="img" aria-label="Half-court diagram with a shot arcing in from the half-court logo, a nod to Steph Curry's range">
+              <rect class="c-line" x="0" y="0" width="500" height="470"/>
+              <rect class="c-paint" x="170" y="0" width="160" height="190"/>
+              <path class="c-line" d="M190 190A60 60 0 0 0 310 190"/>
+              <path class="c-line c-dash" d="M190 190A60 60 0 0 1 310 190"/>
+              <path class="c-line" d="M30 0V142A237.5 237.5 0 0 0 470 142V0"/>
+              <path class="c-line" d="M210 52.5A40 40 0 0 0 290 52.5"/>
+              <path class="c-line" d="M190 470A60 60 0 0 1 310 470"/>
+              <path class="c-board" d="M220 40H280"/>
+              <circle class="c-rim" cx="250" cy="52.5" r="7.5"/>
+              <path class="c-shot" d="M250 405Q150 120 250 60"/>
+              <circle class="c-ball" cx="250" cy="415" r="9"/>
+              <text class="c-label" x="268" y="420">#30 range</text>
+            </svg>
+          </figure>
+        </div>
+        </div>
       </div>
     </section>
   </main>

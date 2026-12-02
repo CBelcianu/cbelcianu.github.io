@@ -170,7 +170,27 @@ h3 { font: 700 17px/1.35 var(--mono); color: var(--text); margin: 0; }
 .otc { border-left: 1px solid var(--line); padding-left: 22px; margin-left: 6px; }
 .otc-intro { margin: 0 0 28px; font-size: 17px; }
 .sub-cmd { font: 500 14.5px var(--mono); color: var(--text); margin: 32px 0 14px; }
-.sub-cmd:first-of-type { margin-top: 0; }
+.ls-out { display: flex; flex-wrap: wrap; gap: 4px 24px; margin: 0; font: 600 14.5px var(--mono); }
+.ls-out a { color: var(--crimson-ink); text-decoration: none; }
+.ls-out a:hover { color: var(--text); text-decoration: underline; }
+.hobby { margin-top: 56px; }
+.hobby-head { font: 600 clamp(16px, 2.4vw, 19px) var(--mono); color: var(--text); margin: 0 0 22px; padding-bottom: 10px; border-bottom: 1px dashed var(--line-strong); }
+.hobby-head .dim { font-weight: 400; }
+.hobby .sub-cmd:first-of-type { margin-top: 0; }
+.hoops { display: grid; gap: 28px 48px; align-items: start; }
+@media (min-width: 760px) { .hoops { grid-template-columns: 1fr 340px; } }
+.hoops-kv { font-size: 15px; line-height: 1.5; display: grid; gap: 10px; }
+.hoops-kv div { grid-template-columns: 64px 1fr; }
+.court-win { margin: 0; background: var(--bg-deep); border: 1px solid var(--line-strong); justify-self: center; width: 100%; max-width: 340px; }
+.court { display: block; width: 100%; height: auto; padding: 14px; }
+.court .c-line, .court .c-paint { fill: none; stroke: var(--mint); stroke-width: 2.5; opacity: .75; }
+.court .c-paint { fill: rgba(164, 212, 180, .06); }
+.court .c-dash { stroke-dasharray: 8 8; }
+.court .c-board { stroke: var(--text); stroke-width: 4; }
+.court .c-rim { fill: none; stroke: var(--crimson-ink); stroke-width: 3.5; }
+.court .c-shot { fill: none; stroke: var(--crimson-ink); stroke-width: 2.5; stroke-dasharray: 2 9; stroke-linecap: round; }
+.court .c-ball { fill: var(--crimson-ink); stroke: var(--bg-deep); stroke-width: 3; }
+.court .c-label { font: 700 22px var(--mono); fill: var(--crimson-ink); }
 .ride { display: grid; gap: 18px 48px; align-items: start; }
 @media (min-width: 760px) { .ride { grid-template-columns: auto 1fr; } }
 .kv { margin: 0; font: 14px/1.8 var(--mono); }
