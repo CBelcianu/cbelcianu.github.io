@@ -162,6 +162,47 @@ h3 { font: 700 17px/1.35 var(--mono); color: var(--text); margin: 0; }
 .skills dd { margin: 0; }
 .skills .tags { margin: 0; }
 
+/* off the clock */
+.otc { border-left: 1px solid var(--line); padding-left: 22px; margin-left: 6px; }
+.otc-intro { margin: 0 0 28px; font-size: 17px; }
+.sub-cmd { font: 500 14.5px var(--mono); color: var(--text); margin: 32px 0 14px; }
+.sub-cmd:first-of-type { margin-top: 0; }
+.ride { display: grid; gap: 18px 48px; align-items: start; }
+@media (min-width: 760px) { .ride { grid-template-columns: auto 1fr; } }
+.kv { margin: 0; font: 14px/1.8 var(--mono); }
+.kv div { display: grid; grid-template-columns: 92px 1fr; gap: 12px; }
+.kv dt { color: var(--mint); font-weight: 700; }
+.kv dt::after { content: ":"; color: var(--muted); }
+.kv dd { margin: 0; color: var(--text-2); }
+.kv .total { color: var(--text); }
+.season-bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; font: 13.5px var(--mono); align-self: center; }
+.season-bars li { display: grid; grid-template-columns: 72px 1fr 72px; gap: 12px; align-items: center; }
+.season-bars .sl { color: var(--muted); }
+.season-bars .bar { height: 12px; background: var(--bg-deep); position: relative; }
+.season-bars .bar::after { content: ""; position: absolute; inset: 0; width: var(--w); background: repeating-linear-gradient(90deg, currentColor 0 8px, transparent 8px 10px); }
+.season-bars .km { text-align: right; color: var(--text); }
+.s1 { color: var(--mint); }
+.s2 { color: var(--crimson-ink); }
+.ride-log { list-style: none; margin: 0; padding: 0; font: 14px var(--mono); max-width: 520px; }
+.ride-log li { display: grid; grid-template-columns: 40px 1fr auto; gap: 12px; padding: 7px 0; border-bottom: 1px dashed var(--line); }
+.ride-log .place { color: var(--text); }
+.ride-log .county { color: var(--muted); }
+.maps { display: grid; gap: 16px; align-items: start; }
+@media (min-width: 900px) { .maps { grid-template-columns: 76fr 52fr; } }
+.map-win { margin: 0; background: var(--bg-deep); border: 1px solid var(--line-strong); min-width: 0; container-type: inline-size; }
+.map { margin: 0; padding: 12px 0; font-family: var(--mono); line-height: 1.2; color: var(--muted); overflow: hidden; }
+.map-ro { font-size: calc((100cqw - 2px) / 76 / .6); }
+.map-zoom { font-size: calc((100cqw - 2px) / 52 / .6); }
+.map .m-in { color: rgba(164, 212, 180, .35); }
+.map .m-edge { color: var(--mint); opacity: .8; }
+.map .m-box { color: var(--crimson-ink); font-weight: 700; }
+.map .m-ref { color: var(--muted); }
+.map .m-county { color: rgba(185, 163, 179, .55); letter-spacing: .1em; }
+.map .lbl { font-weight: 700; }
+.map .s1, .map .s2 { font-weight: 700; }
+.map-legend { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 12px 0 0; font: 13px var(--mono); }
+.map-legend .m-ref { color: var(--muted); }
+
 /* contact + footer */
 .contact p { max-width: 56ch; margin: 0 0 18px; font-size: 17px; }
 .email { font: 700 clamp(17px, 3.6vw, 28px) var(--mono); color: var(--mint); text-decoration: none; word-break: break-all; }
