@@ -176,12 +176,13 @@ h3 { font: 700 17px/1.35 var(--mono); color: var(--text); margin: 0; }
 .hobby { margin-top: 56px; }
 .hobby-head { font: 600 clamp(16px, 2.4vw, 19px) var(--mono); color: var(--text); margin: 0 0 22px; padding-bottom: 10px; border-bottom: 1px dashed var(--line-strong); }
 .hobby-head .dim { font-weight: 400; }
+.hobby-desc { max-width: 68ch; margin: 0 0 30px; font-size: 16.5px; color: var(--text-2); }
 .hobby .sub-cmd:first-of-type { margin-top: 0; }
 .hoops { display: grid; gap: 28px 48px; align-items: start; }
 @media (min-width: 760px) { .hoops { grid-template-columns: 1fr 340px; } }
 .hoops-kv { font-size: 15px; line-height: 1.5; display: grid; gap: 10px; }
 .hoops-kv div { grid-template-columns: 64px 1fr; }
-.court-win { margin: 0; background: var(--bg-deep); border: 1px solid var(--line-strong); justify-self: center; width: 100%; max-width: 340px; }
+.court-win { margin: 0; background: var(--bg-deep); border: 1px solid var(--line-strong); justify-self: center; width: calc(100% - 8px); max-width: 340px; box-shadow: 8px 8px 0 var(--crimson); }
 .court { display: block; width: 100%; height: auto; padding: 14px; }
 .court .c-line, .court .c-paint { fill: none; stroke: var(--mint); stroke-width: 2.5; opacity: .75; }
 .court .c-paint { fill: rgba(164, 212, 180, .06); }
