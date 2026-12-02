@@ -9,7 +9,9 @@ const PHOTOS = {
   tarnita: [
     { src: "photos/tarnita-1.jpg", alt: "Blue Yamaha MT-07 parked in front of a rock face on the road to Tarnița", pos: "50% 65%" },
   ],
-  belis: [],
+  belis: [
+    { src: "photos/belis-1.jpg", alt: "The MT-07 parked on gravel with two adventure bikes near Beliș, pine trees behind", pos: "50% 45%" },
+  ],
   rimetea: [],
   rohia: [],
   "cheile-turzii": [],
