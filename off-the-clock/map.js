@@ -18,11 +18,11 @@ const PHOTOS = {
   rohia: [
     { src: "photos/rohia-1.jpg", alt: "Rohia monastery's churches and copper roofs among green hills under low cloud", pos: "50% 40%" },
   ],
-  "cheile-turzii": [
-    { src: "photos/cheile-turzii-1.jpg", alt: "The MT-07 parked on a paved square near Cheile Turzii, green fields behind", pos: "50% 55%" },
+  "turda-gorge": [
+    { src: "photos/turda-gorge-1.jpg", alt: "The MT-07 parked on a paved square near Turda Gorge, green fields behind", pos: "50% 55%" },
   ],
-  "cascada-sipote": [
-    { src: "photos/cascada-sipote-1.jpg", alt: "Cascada Șipote: water spilling over mossy orange travertine in the forest", pos: "50% 55%" },
+  "sipote-waterfall": [
+    { src: "photos/sipote-waterfall-1.jpg", alt: "Șipote Waterfall: water spilling over mossy orange travertine in the forest", pos: "50% 55%" },
   ],
 };
 
