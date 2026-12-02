@@ -6,6 +6,9 @@
 // Photos are square crops; `pos` is the focal point kept in view when a phone
 // shows them in a wider strip, e.g. { src, alt, pos: "50% 70%" }.
 const PHOTOS = {
+  "cluj-napoca": [
+    { src: "photos/cluj-napoca-1.jpg", alt: "Ornate old-town façades in Cluj-Napoca framing the dome of the Orthodox cathedral", pos: "50% 60%" },
+  ],
   tarnita: [
     { src: "photos/tarnita-1.jpg", alt: "Blue Yamaha MT-07 parked in front of a rock face on the road to Tarnița", pos: "50% 65%" },
   ],
@@ -158,7 +161,9 @@ const PHOTOS = {
     photoIdx = 0;
     pop.querySelector(".pp-name").textContent = g.dataset.name;
     pop.querySelector(".pp-county").textContent = g.dataset.county;
-    pop.querySelector(".pp-season").textContent = g.dataset.season;
+    const hq = g.dataset.season === "hq";
+    pop.querySelector(".pp-season-dt").textContent = hq ? "hq" : "season";
+    pop.querySelector(".pp-season").textContent = hq ? "where I'm based" : g.dataset.season;
     readout.textContent = g.dataset.info;
     renderPhoto();
     pop.hidden = false;
@@ -166,8 +171,12 @@ const PHOTOS = {
       if (center) upp = Math.min(upp, homeUpp);
       cx = +g.dataset.x;
       cy = +g.dataset.y;
-      // on phones the window covers the lower part of the map: keep the place above it
-      if (W() < 560) cy += (pop.offsetHeight / 2) * upp;
+      // on phones the window covers the lower part of the map: centre the place
+      // in the strip that stays visible above it
+      if (W() < 560) {
+        const target = Math.max((H() - pop.offsetHeight - 8) / 2, 28);
+        cy += (H() / 2 - target) * upp;
+      }
     }
     apply();
   }
