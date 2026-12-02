@@ -68,6 +68,9 @@ h1 { font: 800 clamp(38px, 7vw, 64px)/1.04 var(--mono); letter-spacing: -.04em; 
 .btn-primary { background: var(--mint); color: var(--bg); border-color: var(--mint); }
 .btn-primary .btn-pre { color: var(--crimson); }
 .btn-primary:hover { background: var(--text); color: var(--bg); }
+.btn-pink { background: var(--crimson-ink); color: var(--bg); border-color: var(--crimson-ink); }
+.btn-pink .btn-pre { color: var(--bg-deep); }
+.btn-pink:hover { background: var(--text); border-color: var(--text); color: var(--bg); }
 .links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 22px; font: 13.5px var(--mono); color: var(--muted); }
 .links a { color: var(--muted); text-decoration: none; }
 .links a::before { content: "↗ "; color: var(--crimson-ink); }
@@ -93,9 +96,10 @@ h1 { font: 800 clamp(38px, 7vw, 64px)/1.04 var(--mono); letter-spacing: -.04em; 
 .fetch-logo { margin: 4px 0 0; font: 700 14px/1.1 var(--mono); color: var(--crimson-ink); text-shadow: 0 0 10px rgba(255, 92, 138, .35); flex: none; }
 @media (max-width: 640px) { .fetch-logo { display: none; } }
 .fetch-info { min-width: 0; }
-.fetch-title { margin: 0; color: var(--muted); font-weight: 700; }
-.fetch-title span { color: var(--mint); }
-.fetch-rule { margin: 0 0 6px; color: var(--muted); }
+.fetch-title { margin: 0; font-weight: 700; }
+.fetch-title a { color: var(--crimson-ink); text-decoration: none; }
+.fetch-title a:hover { color: var(--text); }
+.fetch-rule { margin: 0 0 6px; color: var(--crimson-ink); }
 .fetch dl { margin: 0; }
 .fetch dl div { display: grid; grid-template-columns: 92px 1fr; gap: 12px; }
 .fetch dt { color: var(--crimson-ink); font-weight: 700; }
