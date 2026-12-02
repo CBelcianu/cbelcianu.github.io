@@ -21,7 +21,9 @@ const PHOTOS = {
   "cheile-turzii": [
     { src: "photos/cheile-turzii-1.jpg", alt: "The MT-07 parked on a paved square near Cheile Turzii, green fields behind", pos: "50% 55%" },
   ],
-  "cascada-sipote": [],
+  "cascada-sipote": [
+    { src: "photos/cascada-sipote-1.jpg", alt: "Cascada Șipote: water spilling over mossy orange travertine in the forest", pos: "50% 55%" },
+  ],
 };
 
 (() => {
