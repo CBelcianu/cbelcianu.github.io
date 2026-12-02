@@ -15,7 +15,9 @@ const PHOTOS = {
   rimetea: [
     { src: "photos/rimetea-1.jpg", alt: "The MT-07 and a friend's adventure bike stopped on a paved lot near Rimetea, green hills behind", pos: "50% 40%" },
   ],
-  rohia: [],
+  rohia: [
+    { src: "photos/rohia-1.jpg", alt: "Rohia monastery's churches and copper roofs among green hills under low cloud", pos: "50% 40%" },
+  ],
   "cheile-turzii": [
     { src: "photos/cheile-turzii-1.jpg", alt: "The MT-07 parked on a paved square near Cheile Turzii, green fields behind", pos: "50% 55%" },
   ],
