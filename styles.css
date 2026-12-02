@@ -226,7 +226,7 @@ h3 { font: 700 17px/1.35 var(--mono); color: var(--text); margin: 0; }
 .rm-pop .win-bar span { margin-left: auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .rm-pop-x { font: 600 12px var(--mono); color: var(--mint); background: none; border: 0; padding: 0 2px; margin-left: 8px; cursor: pointer; }
 .rm-pop-x:hover { color: var(--text); }
-.rm-pop-photo { aspect-ratio: 4 / 3; background: var(--bg); border-bottom: 1px solid var(--line); }
+.rm-pop-photo { aspect-ratio: 1; background: var(--bg); border-bottom: 1px solid var(--line); }
 .rm-pop.sheet .rm-pop-photo { aspect-ratio: 16 / 9; }
 .rm-pop-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .rm-pop-photo .empty { height: 100%; display: grid; place-items: center; margin: 0; font: 12.5px var(--mono); color: var(--muted); background: repeating-linear-gradient(45deg, transparent 0 6px, rgba(164, 212, 180, .05) 6px 7px); }

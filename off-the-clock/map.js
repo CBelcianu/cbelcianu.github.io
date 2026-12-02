@@ -3,9 +3,12 @@
 // Clicking a place (or a ride-log row) opens a details window with photos.
 
 // Photos per place, shown in the details window. Paths are relative to this page.
-// e.g. rohia: [{ src: "photos/rohia-1.jpg", alt: "MT-07 parked outside Rohia monastery" }]
+// Photos are square crops; `pos` is the focal point kept in view when a phone
+// shows them in a wider strip, e.g. { src, alt, pos: "50% 70%" }.
 const PHOTOS = {
-  tarnita: [],
+  tarnita: [
+    { src: "photos/tarnita-1.jpg", alt: "Blue Yamaha MT-07 parked in front of a rock face on the road to Tarnița", pos: "50% 65%" },
+  ],
   belis: [],
   rimetea: [],
   rohia: [],
@@ -108,6 +111,7 @@ const PHOTOS = {
       img.src = ph.src;
       img.alt = ph.alt || current.dataset.name;
       img.decoding = "async";
+      if (ph.pos) img.style.objectPosition = ph.pos;
       photoBox.append(img);
     }
     nav.hidden = list.length < 2;
