@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Off the clock · Cătălin Belcianu</title>
+  <meta name="description" content="Cătălin Belcianu off the clock: motorcycling seasons, places ridden and a map of the trips.">
+  <meta name="theme-color" content="#3B1C32">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%233B1C32'/%3E%3Ctext x='5' y='22' font-family='monospace' font-size='16' font-weight='700' fill='%23A4D4B4'%3E%3E_%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="host" href="../"><span class="u">cbelcianu</span><span class="dim">:</span><span class="path">~/off-the-clock</span></a>
+      <nav aria-label="Pages">
+        <a href="../"><span class="nav-pre">cd </span>~</a>
+        <a href="../#experience"><span class="nav-pre">cd ~/</span>experience</a>
+        <a href="../#contact"><span class="nav-pre">cd ~/</span>contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap section page-top" id="off-the-clock">
+      <h1 class="sec-head"><span class="ps1">~ $</span> <span class="cmd-text">cd ~/off-the-clock</span></h1>
+      <div class="otc">
+        <p class="otc-intro">What I'm up to when I'm not shipping code.</p>
+
+        <h3 class="sub-cmd"><span class="ps1">~/off-the-clock $</span> ride --stats</h3>
+        <div class="ride">
+          <dl class="kv">
+            <div><dt>bike</dt><dd>2025 yamaha mt-07</dd></div>
+            <div><dt>seasons</dt><dd>2</dd></div>
+            <div><dt>distance</dt><dd><b class="total">2,460 km</b></dd></div>
+            <div><dt>places</dt><dd>6 across 3 counties</dd></div>
+          </dl>
+          <ul class="season-bars" aria-label="Distance per season">
+            <li class="s1"><span class="sl">season 1</span><span class="bar" style="--w:82.2%"></span><span class="km">1,110 km</span></li>
+            <li class="s2"><span class="sl">season 2</span><span class="bar" style="--w:100%"></span><span class="km">1,350 km</span></li>
+          </ul>
+        </div>
+
+        <h3 class="sub-cmd"><span class="ps1">~/off-the-clock $</span> ride --log</h3>
+        <ol class="ride-log">
+              <li class="s1"><span class="season">s1</span><span class="place">tarnița</span><span class="county">cluj</span></li>
+              <li class="s1"><span class="season">s1</span><span class="place">beliș</span><span class="county">cluj</span></li>
+              <li class="s1"><span class="season">s1</span><span class="place">rimetea</span><span class="county">alba</span></li>
+              <li class="s2"><span class="season">s2</span><span class="place">rohia</span><span class="county">maramureș</span></li>
+              <li class="s2"><span class="season">s2</span><span class="place">cheile turzii</span><span class="county">cluj</span></li>
+              <li class="s2"><span class="season">s2</span><span class="place">cascada șipote</span><span class="county">alba</span></li>
+        </ol>
+
+        <h3 class="sub-cmd"><span class="ps1">~/off-the-clock $</span> ride --map</h3>
+        <div class="maps">
+          <figure class="map-win">
+            <div class="win-bar"><i></i><i></i><i></i><span>~/rides/romania.map</span></div>
+            <pre class="map map-ro" role="img" aria-label="ASCII map of Romania with the riding area in the north-west boxed">                                                   <span class="m-edge">█</span>
+                       <span class="m-edge">█</span>                        <span class="m-edge">███</span><span class="m-in">·</span><span class="m-edge">██</span>
+                     <span class="m-edge">██</span><span class="m-in">·</span><span class="m-edge">███████████</span>      <span class="m-edge">███████</span><span class="m-in">······</span><span class="m-edge">█</span>
+                 <span class="m-edge">███</span><span class="m-box">zoom</span><span class="m-in">···········</span><span class="m-edge">██</span> <span class="m-edge">███</span><span class="m-in">··············</span><span class="m-edge">█</span>
+               <span class="m-edge">██</span><span class="m-in">···</span><span class="m-box">┌─────────┐</span><span class="m-in">······</span><span class="m-edge">█</span><span class="m-in">··················</span><span class="m-edge">█</span>
+              <span class="m-edge">█</span><span class="m-in">·····</span><span class="m-box">│</span><span class="m-in">········</span><span class="s2">•</span><span class="m-box">│</span><span class="m-in">··························</span><span class="m-edge">█</span>
+             <span class="m-edge">█</span><span class="m-in">······</span><span class="m-box">│</span><span class="m-in">·········</span><span class="m-box">│</span><span class="m-in">···························</span><span class="m-edge">██</span>
+            <span class="m-edge">█</span><span class="m-in">·······</span><span class="m-box">│</span><span class="m-in">·········</span><span class="m-box">│</span><span class="m-in">·····························</span><span class="m-edge">██</span>
+           <span class="m-edge">█</span><span class="m-in">········</span><span class="m-box">│</span><span class="m-in">·········</span><span class="m-box">│</span><span class="m-in">······························</span><span class="m-edge">█</span>
+          <span class="m-edge">█</span><span class="m-in">·········</span><span class="m-box">│</span><span class="m-in">·</span><span class="s1">•</span><span class="m-in">·</span><span class="s1">•</span><span class="m-in">·····</span><span class="m-box">│</span><span class="m-in">·······························</span><span class="m-edge">█</span>
+         <span class="m-edge">█</span><span class="m-in">··········</span><span class="m-box">│</span><span class="m-in">····</span><span class="s2">•</span><span class="s1">•</span><span class="s2">•</span><span class="m-in">··</span><span class="m-box">│</span><span class="m-in">·······························</span><span class="m-edge">█</span>
+        <span class="m-edge">█</span><span class="m-in">···········</span><span class="m-box">└─────────┘</span><span class="m-in">·······························</span><span class="m-edge">█</span>
+ <span class="m-edge">██</span> <span class="m-edge">████</span><span class="m-in">······················································</span><span class="m-edge">█</span>
+  <span class="m-edge">██</span><span class="m-in">·························································</span><span class="m-edge">█</span>
+    <span class="m-edge">█</span><span class="m-in">·························································</span><span class="m-edge">█</span>
+     <span class="m-edge">█</span><span class="m-in">·······················································</span><span class="m-edge">█</span>
+      <span class="m-edge">██</span><span class="m-in">······················································</span><span class="m-edge">██</span>        <span class="m-edge">█</span>
+        <span class="m-edge">██</span><span class="m-in">······················································</span><span class="m-edge">██</span>  <span class="m-edge">████</span><span class="m-in">·</span><span class="m-edge">██</span>
+          <span class="m-edge">█</span><span class="m-in">·······················································</span><span class="m-edge">████</span><span class="m-in">····</span><span class="m-edge">█</span>
+           <span class="m-edge">█</span><span class="m-in">·······················································</span><span class="m-edge">█</span>  <span class="m-edge">████</span>
+            <span class="m-edge">███</span><span class="m-in">·</span><span class="m-edge">███</span><span class="m-in">················································</span><span class="m-edge">█</span> <span class="m-edge">█</span>
+               <span class="m-edge">█</span>   <span class="m-edge">█</span><span class="m-in">···············································</span><span class="m-edge">█</span>
+                   <span class="m-edge">██</span><span class="m-in">·························</span><span class="m-ref">+</span><span class="m-in">·</span><span class="m-ref">bucurești</span><span class="m-in">·········</span><span class="m-edge">█</span>
+                     <span class="m-edge">█</span><span class="m-in">·························</span><span class="m-edge">████████████</span><span class="m-in">·······</span><span class="m-edge">█</span>
+                      <span class="m-edge">██████</span><span class="m-in">·················</span><span class="m-edge">██</span>            <span class="m-edge">███</span><span class="m-in">····</span><span class="m-edge">█</span>
+                            <span class="m-edge">█████████████████</span>                 <span class="m-edge">████</span>
+
+</pre>
+          </figure>
+          <figure class="map-win">
+            <div class="win-bar"><i></i><i></i><i></i><span>~/rides/zoom.map</span></div>
+            <pre class="map map-zoom" role="img" aria-label="Zoomed map of Cluj, Alba and Maramureș showing the six places visited"><span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+                   <span class="m-county">MARAMUREȘ</span>
+<span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+                                    <span class="s2 lbl"> rohia </span><span class="s2">●</span>
+<span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+
+<span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+
+<span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+
+<span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+
+<span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+
+<span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span><span class="m-county">CLUJ</span> <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+
+<span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+
+<span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+
+<span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+                               <span class="m-ref">+</span><span class="m-ref lbl"> cluj-napoca </span>
+<span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span><span class="s1 lbl"> tarnița </span><span class="s1">●</span> <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+
+<span class="m-in">·</span><span class="s1 lbl"> beliș </span><span class="s1">●</span><span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+
+<span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+                                   <span class="s2">●</span><span class="s2 lbl"> cheile turzii </span>
+<span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+
+<span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="s1">●</span><span class="s1 lbl"> rimetea </span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+
+<span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span><span class="s2 lbl"> cascada șipote </span><span class="s2">●</span><span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>
+
+<span class="m-in">·</span> <span class="m-county">ALBA</span><span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span>  <span class="m-in">·</span></pre>
+          </figure>
+        </div>
+        <p class="map-legend"><span class="s1">● season 1</span><span class="s2">● season 2</span><span class="m-ref">+ reference</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p class="footer-hint"><span class="ps1">~/off-the-clock $</span> <a href="../">cd ~</a> <span class="dim"># back to the work stuff</span></p>
+    <p><span class="ps1">~ $</span> exit <span class="dim"># © <span id="year">2026</span> Cătălin Belcianu</span></p>
+  </footer>
+
+  <script src="../main.js" defer></script>
+</body>
+</html>

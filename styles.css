@@ -210,6 +210,11 @@ h3 { font: 700 17px/1.35 var(--mono); color: var(--text); margin: 0; }
 .email:hover { color: var(--text); }
 .footer { padding-top: 72px; padding-bottom: 40px; font: 13px var(--mono); color: var(--text); }
 .footer p { margin: 0; }
+.footer-hint { margin-bottom: 8px !important; }
+.footer-hint a { color: var(--mint); text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+.footer-hint a:hover { border-color: var(--mint); }
+.page-top { padding-top: 56px; }
+h1.sec-head { font: 500 clamp(20px, 3.4vw, 28px) var(--mono); letter-spacing: 0; color: var(--text); }
 
 /* reveal */
 .reveal { opacity: 0; transform: translateY(10px); transition: opacity .5s, transform .5s; }
