@@ -4,32 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cătălin Belcianu · Senior Software Engineer</title>
-  <meta name="description" content="Cătălin Belcianu — Senior Software Engineer building multi-tenant web platforms, from core architecture to infrastructure.">
-  <meta property="og:title" content="Cătălin Belcianu · Senior Software Engineer">
-  <meta property="og:description" content="Senior Software Engineer building multi-tenant web platforms, from core architecture to infrastructure.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' fill='%23ffb000' text-anchor='middle'%3ECB%3C/text%3E%3C/svg%3E">
+  <meta name="description" content="Cătălin Belcianu: Senior Software Engineer building multi-tenant web platforms, from core architecture to infrastructure.">
+  <meta name="theme-color" content="#3B1C32">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%233B1C32'/%3E%3Ctext x='5' y='22' font-family='monospace' font-size='16' font-weight='700' fill='%23A4D4B4'%3E%3E_%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav">
-    <div class="wrap nav-inner">
-      <a class="brand" href="#top" aria-label="Home">cb<span class="caret-static">_</span></a>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="host" href="#top"><span class="u">catalin</span><span class="at-sign">@</span><span class="h">belcianu</span><span class="dim">:</span><span class="path">~</span></a>
       <nav aria-label="Sections">
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
+        <a href="#experience"><span class="nav-pre">cd </span>experience</a>
+        <a href="#projects"><span class="nav-pre">cd </span>projects</a>
+        <a href="#skills"><span class="nav-pre">cd </span>skills</a>
+        <a href="#contact"><span class="nav-pre">cd </span>contact</a>
       </nav>
-      <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
-        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M1.5 12h3M19.5 12h3M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
-        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
-      </button>
     </div>
   </header>
 
@@ -37,11 +31,9 @@
     <!-- HERO -->
     <section class="hero wrap" id="top">
       <div class="hero-text">
-        <p class="eyebrow mono">Hi, I'm</p>
+        <p class="cmd"><span class="ps1">~ $</span> <span class="cmd-text">whoami</span></p>
         <h1>Cătălin Belcianu</h1>
-        <p class="role mono" aria-label="Senior Software Engineer">
-          <span class="typed" data-words="Senior Software Engineer|multi-tenant platforms|Python · TypeScript · Go|architecture → infrastructure">Senior Software Engineer</span><span class="caret" aria-hidden="true"></span>
-        </p>
+        <p class="role"><span class="arrow">&gt;</span> <span class="typed" data-words="Senior Software Engineer|multi-tenant platforms|Python · TypeScript · Go|architecture → infrastructure">Senior Software Engineer</span><span class="caret" aria-hidden="true"></span></p>
         <p class="lede">
           I've spent 6+ years building multi-tenant web platforms, from core architecture
           to infrastructure provisioning. I like owning complex features end to end, and
@@ -49,85 +41,77 @@
           onto a new composition engine, with zero downtime.
         </p>
         <div class="cta">
-          <a class="btn btn-primary" href="mailto:catalin.belcianu@gmail.com">Get in touch</a>
-          <a class="btn" href="assets/Catalin_Belcianu_Resume.pdf" download>Download résumé</a>
+          <a class="btn btn-primary" href="mailto:catalin.belcianu@gmail.com"><span class="btn-pre">$ </span>./contact.sh</a>
+          <a class="btn" href="assets/Catalin_Belcianu_Resume.pdf" download><span class="btn-pre">$ </span>wget resume.pdf</a>
         </div>
-        <ul class="socials" aria-label="Profiles">
-          <li><a href="https://github.com/cbelcianu" rel="me noopener" target="_blank">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.7 5.38-5.27 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
-            GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/catalinbelcianu" rel="me noopener" target="_blank">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-            LinkedIn</a></li>
-          <li><span class="loc">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
-            Cluj-Napoca, Romania · Remote</span></li>
+        <ul class="links" aria-label="Profiles">
+          <li><a href="https://github.com/cbelcianu" rel="me noopener" target="_blank">github/cbelcianu</a></li>
+          <li><a href="https://www.linkedin.com/in/catalinbelcianu" rel="me noopener" target="_blank">linkedin/catalinbelcianu</a></li>
+          <li><span>cluj-napoca, ro · remote</span></li>
         </ul>
       </div>
 
       <figure class="portrait">
-        <!-- Drop your photo at assets/photo.jpg; initials show until then -->
-        <img src="assets/photo.jpg" alt="Portrait of Cătălin Belcianu" width="320" height="320"
-             onerror="this.remove()">
-        <span class="initials" aria-hidden="true">CB</span>
+        <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>~/me.jpg</span></div>
+        <div class="photo"><img src="assets/photo.jpg" alt="Portrait of Cătălin Belcianu" width="640" height="640"></div>
+        <figcaption class="exif" aria-hidden="true">uid=catalin · status: <b>online</b></figcaption>
       </figure>
     </section>
 
     <!-- HIGHLIGHTS -->
-    <section class="wrap stats" aria-label="Highlights">
-      <div class="stat"><span class="num">6+</span><span class="lbl">years building production platforms</span></div>
-      <div class="stat"><span class="num">0</span><span class="lbl">downtime on a core data-model migration</span></div>
-      <div class="stat"><span class="num">−70%</span><span class="lbl">computation cost in a legacy simulator</span></div>
-      <div class="stat"><span class="num">~85&nbsp;B</span><span class="lbl">per real-time game state update</span></div>
+    <section class="wrap stats-wrap" aria-label="Highlights">
+      <p class="cmd"><span class="ps1">~ $</span> <span class="cmd-text">stats --highlights</span></p>
+      <div class="stats">
+        <div class="stat"><span class="num">6+</span><span class="lbl">years building production platforms</span></div>
+        <div class="stat"><span class="num">0</span><span class="lbl">downtime on a core data-model migration</span></div>
+        <div class="stat"><span class="num">−70%</span><span class="lbl">computation cost in a legacy simulator</span></div>
+        <div class="stat"><span class="num">~85B</span><span class="lbl">per real-time game state update</span></div>
+      </div>
     </section>
 
     <!-- EXPERIENCE -->
     <section class="wrap section" id="experience">
-      <h2><span class="mono idx">01</span> Experience</h2>
+      <h2 class="sec-head"><span class="ps1">~ $</span> <span class="cmd-text">cat experience.log</span></h2>
 
       <ol class="timeline">
         <li class="job">
           <div class="job-head">
-            <div>
-              <h3>Senior Software Engineer <span class="at">@ Apadua</span></h3>
-              <p class="meta">Cologne, Germany · Remote</p>
-            </div>
-            <p class="when mono">Jan 2025 — Present</p>
+            <h3>Senior Software Engineer <span class="org">@ Apadua</span></h3>
+            <p class="when">2025-01 → <span class="now">present</span></p>
           </div>
+          <p class="meta">cologne, de · remote</p>
           <ul class="bullets">
-            <li>Moved the platform's core data model onto a new composition engine with <strong>zero downtime and no regressions</strong>, verifying every migrated component against the legacy system with a parity test harness before release.</li>
+            <li>Moved the platform's core data model onto a new composition engine with <mark>zero downtime and no regressions</mark>, verifying every migrated component against the legacy system with a parity test harness before release.</li>
             <li>Co-architected and rewrote the legacy application suite with Django and FastAPI using Vertical Slice Architecture and CQRS, a default-deny ABAC permission engine, schema-per-tenant multi-tenancy and event-driven side effects through Celery.</li>
             <li>Led the financial analytics module: configurable pivot views with median and weighted-average aggregations, saved and organization-wide views, and side-by-side vendor comparison, replacing the legacy grids on every financial tab.</li>
             <li>Provisioned the Azure and Kubernetes (AKS) infrastructure in Pulumi, hardened authentication with per-email and per-IP lockout, and helped build the MCP server that connects the platform to Dify AI workflows.</li>
           </ul>
-          <ul class="tags"><li>Django</li><li>FastAPI</li><li>CQRS</li><li>ABAC</li><li>Celery</li><li>Azure AKS</li><li>Pulumi</li><li>MCP</li></ul>
+          <ul class="tags"><li>django</li><li>fastapi</li><li>cqrs</li><li>abac</li><li>celery</li><li>azure-aks</li><li>pulumi</li><li>mcp</li></ul>
         </li>
 
         <li class="job">
           <div class="job-head">
-            <div>
-              <h3>Software Developer <span class="at">@ Mibrex Soft (Django Coders)</span></h3>
-              <p class="meta">Cluj-Napoca, Romania · On-site</p>
-            </div>
-            <p class="when mono">Jul 2020 — Dec 2024</p>
+            <h3>Software Developer <span class="org">@ Mibrex Soft (Django Coders)</span></h3>
+            <p class="when">2020-07 → 2024-12</p>
           </div>
+          <p class="meta">cluj-napoca, ro · on-site</p>
           <ul class="bullets">
-            <li>Optimized database queries and application performance in a legacy circuit simulator (NI Multisim Live Online), <strong>cutting computation cost by 70%</strong>.</li>
+            <li>Optimized database queries and application performance in a legacy circuit simulator (NI Multisim Live Online), <mark>cutting computation cost by 70%</mark>.</li>
             <li>Shipped an MFA and SSO flow for a clinical app (National Quality Systems).</li>
             <li>Co-architected and built an in-house reusable module library covering multi-tenancy, authentication, SSO, RBAC, notifications and logging.</li>
           </ul>
-          <ul class="tags"><li>Python</li><li>Django</li><li>PostgreSQL</li><li>SSO / MFA</li><li>RBAC</li></ul>
+          <ul class="tags"><li>python</li><li>django</li><li>postgresql</li><li>sso/mfa</li><li>rbac</li></ul>
         </li>
       </ol>
     </section>
 
     <!-- PROJECTS -->
     <section class="wrap section" id="projects">
-      <h2><span class="mono idx">02</span> Projects</h2>
+      <h2 class="sec-head"><span class="ps1">~ $</span> <span class="cmd-text">ls projects/</span></h2>
 
       <article class="project">
         <div class="project-body">
-          <h3>Lastkey</h3>
+          <h3><span class="dir">projects/</span>lastkey</h3>
           <p class="project-sub">A real-time multiplayer typing battle royale.</p>
           <p>Thousands of concurrent 16-player matches with round-by-round elimination: type fast, type clean, be the last one standing.</p>
           <ul class="bullets">
@@ -135,15 +119,15 @@
             <li>Custom binary WebSocket protocol that shrinks state updates to ~85 bytes.</li>
             <li>Server-authoritative scoring with keystroke rate-limiting and timing-based anti-cheat, validated with a custom load-testing tool.</li>
           </ul>
-          <ul class="tags"><li>Go</li><li>Svelte</li><li>TypeScript</li><li>WebSockets</li></ul>
-          <a class="link-arrow" href="https://github.com/cbelcianu/lastkey" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">→</span></a>
+          <ul class="tags"><li>go</li><li>svelte</li><li>typescript</li><li>websockets</li></ul>
+          <a class="link-arrow" href="https://github.com/cbelcianu/lastkey" target="_blank" rel="noopener">git clone lastkey <span aria-hidden="true">→</span></a>
         </div>
         <div class="terminal" aria-hidden="true">
-          <div class="term-bar"><i></i><i></i><i></i><span class="mono">lastkey · round 4 / 15</span></div>
-          <div class="term-body mono">
-            <p class="prompt"><span class="done">the quick brown fox jumps </span><span class="cur">o</span><span class="todo">ver the lazy dog</span></p>
+          <div class="win-bar"><i></i><i></i><i></i><span>lastkey · round 4/15 · 12 alive</span></div>
+          <div class="term-body">
+            <p class="prompt"><span class="done">the quick brown fox jumps </span><span class="cur">o</span><span class="todo">ver the lazy dog while the</span></p>
             <ul class="board">
-              <li><span>you</span><b style="--w:82%"></b><em>112 wpm</em></li>
+              <li class="me"><span>you</span><b style="--w:82%"></b><em>112 wpm</em></li>
               <li><span>p_07</span><b style="--w:74%"></b><em>101 wpm</em></li>
               <li><span>p_12</span><b style="--w:61%"></b><em>88 wpm</em></li>
               <li class="out"><span>p_03</span><b style="--w:30%"></b><em>eliminated</em></li>
@@ -155,46 +139,36 @@
 
     <!-- SKILLS -->
     <section class="wrap section" id="skills">
-      <h2><span class="mono idx">03</span> Skills</h2>
-      <div class="skills">
-        <div class="skill-group">
-          <h3>Languages</h3>
-          <ul class="tags lg"><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>Go</li><li>SQL</li></ul>
-        </div>
-        <div class="skill-group">
-          <h3>Frameworks &amp; tools</h3>
-          <ul class="tags lg"><li>Django</li><li>FastAPI</li><li>React</li><li>Next.js</li><li>Svelte</li><li>PostgreSQL</li><li>Celery</li><li>RabbitMQ</li><li>Redis</li><li>Docker</li><li>Kubernetes</li><li>Azure</li><li>Pulumi</li><li>Playwright</li><li>Claude Code</li><li>MCP</li><li>Dify</li></ul>
-        </div>
-        <div class="skill-group">
-          <h3>Concepts</h3>
-          <ul class="tags lg"><li>Distributed Systems</li><li>Vertical Slice Architecture</li><li>CQRS</li><li>Event-Driven Architecture</li><li>ABAC</li><li>Multi-Tenancy</li><li>RESTful APIs</li><li>CI/CD</li></ul>
-        </div>
-      </div>
+      <h2 class="sec-head"><span class="ps1">~ $</span> <span class="cmd-text">skills --list</span></h2>
+      <dl class="skills">
+        <div class="skill-row"><dt>languages</dt><dd><ul class="tags lg"><li>python</li><li>typescript</li><li>javascript</li><li>go</li><li>sql</li></ul></dd></div>
+        <div class="skill-row"><dt>frameworks</dt><dd><ul class="tags lg"><li>django</li><li>fastapi</li><li>react</li><li>next.js</li><li>svelte</li><li>postgresql</li><li>celery</li><li>rabbitmq</li><li>redis</li><li>docker</li><li>kubernetes</li><li>azure</li><li>pulumi</li><li>playwright</li><li>claude-code</li><li>mcp</li><li>dify</li></ul></dd></div>
+        <div class="skill-row"><dt>concepts</dt><dd><ul class="tags lg"><li>distributed-systems</li><li>vertical-slice</li><li>cqrs</li><li>event-driven</li><li>abac</li><li>multi-tenancy</li><li>rest</li><li>ci/cd</li></ul></dd></div>
+      </dl>
     </section>
 
     <!-- EDUCATION -->
     <section class="wrap section" id="education">
-      <h2><span class="mono idx">04</span> Education</h2>
-      <div class="job-head edu">
-        <div>
-          <h3>BSc Computer Science <span class="at">@ Babeș-Bolyai University</span></h3>
-          <p class="meta">Cluj-Napoca, Romania · Operating Systems, Databases, Networks, Algorithms, Compilers, AI</p>
+      <h2 class="sec-head"><span class="ps1">~ $</span> <span class="cmd-text">cat education.txt</span></h2>
+      <div class="job edu">
+        <div class="job-head">
+          <h3>BSc Computer Science <span class="org">@ Babeș-Bolyai University</span></h3>
+          <p class="when">2017 → 2020</p>
         </div>
-        <p class="when mono">2017 — 2020</p>
+        <p class="meta">cluj-napoca, ro · operating systems, databases, networks, algorithms, compilers, ai</p>
       </div>
     </section>
 
     <!-- CONTACT -->
     <section class="wrap section contact" id="contact">
-      <h2><span class="mono idx">05</span> Let's talk</h2>
+      <h2 class="sec-head"><span class="ps1">~ $</span> <span class="cmd-text">./contact.sh</span></h2>
       <p>Open to interesting problems in platform architecture, distributed systems and real-time apps. The fastest way to reach me is email.</p>
-      <a class="email mono" href="mailto:catalin.belcianu@gmail.com">catalin.belcianu@gmail.com</a>
+      <a class="email" href="mailto:catalin.belcianu@gmail.com">catalin.belcianu@gmail.com</a>
     </section>
   </main>
 
   <footer class="wrap footer">
-    <p class="mono">© <span id="year">2026</span> Cătălin Belcianu</p>
-    <p class="mono muted">Built by hand · hosted on GitHub Pages</p>
+    <p><span class="ps1">~ $</span> exit <span class="dim"># © <span id="year">2026</span> Cătălin Belcianu</span></p>
   </footer>
 
   <script src="main.js" defer></script>
