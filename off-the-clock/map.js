@@ -12,7 +12,9 @@ const PHOTOS = {
   belis: [
     { src: "photos/belis-1.jpg", alt: "The MT-07 parked on gravel with two adventure bikes near Beliș, pine trees behind", pos: "50% 45%" },
   ],
-  rimetea: [],
+  rimetea: [
+    { src: "photos/rimetea-1.jpg", alt: "The MT-07 and a friend's adventure bike stopped on a paved lot near Rimetea, green hills behind", pos: "50% 40%" },
+  ],
   rohia: [],
   "cheile-turzii": [],
   "cascada-sipote": [],
