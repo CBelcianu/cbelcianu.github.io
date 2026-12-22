@@ -141,6 +141,9 @@ h3 { font: 700 17px/1.35 var(--mono); color: var(--text); margin: 0; }
 .project p { margin: 0; }
 .link-arrow { display: inline-block; margin-top: 20px; font: 600 14px var(--mono); color: var(--mint); text-decoration: none; border-bottom: 1px solid var(--mint); }
 .link-arrow:hover { color: var(--text); border-color: var(--crimson); }
+.proj-links { display: flex; flex-wrap: wrap; gap: 0 28px; margin: 0; }
+.fetch dd a { color: var(--mint); text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+.fetch dd a:hover { color: var(--text); border-color: var(--crimson-ink); }
 .terminal { background: var(--bg-deep); border: 1px solid var(--line-strong); min-width: 0; box-shadow: 10px 10px 0 var(--crimson); }
 .term-body { padding: 18px; font: 13.5px var(--mono); }
 .prompt { margin: 0 0 18px !important; line-height: 1.7; word-break: break-word; }
